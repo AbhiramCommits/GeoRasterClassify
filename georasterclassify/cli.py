@@ -11,6 +11,7 @@ from typing import Any
 
 from georasterclassify.archive import query_scenes, scene_shape
 from georasterclassify.config import PipelineConfig
+from georasterclassify.preprocess import make_datasets
 
 LOGGER = logging.getLogger(__name__)
 
@@ -86,6 +87,36 @@ def command_query(args: argparse.Namespace) -> int:
     return 0 if result.scenes else 1
 
 
+def command_prep(args: argparse.Namespace) -> int:
+    """Query labelled scenes, build features, and cache scene-disjoint tile splits."""
+
+    config = _load_config(args)
+    result = query_scenes(config, require_labels=True)
+    if not result.scenes:
+        print("No labelled scenes matched; run scripts/make_synthetic_archive.py first.")
+        return 1
+    if result.fallback_reason:
+        print(f"note: {result.fallback_reason}")
+    stats = make_datasets(
+        result.scenes,
+        config,
+        source_mode=result.source_mode,
+        fallback_reason=result.fallback_reason,
+    )
+    shape = stats["feature_stack_shape"]
+    print(f"feature stack: {tuple(shape)} ({stats['n_features']} features per pixel)")
+    for split_name, split in stats["splits"].items():
+        counts = split["class_pixel_counts"]
+        count_text = ", ".join(f"{name}={counts[name]}" for name in counts)
+        print(
+            f"{split_name:<5} {split['n_tiles']:>4} tiles from {len(split['scenes'])} scenes "
+            f"[{count_text}]"
+        )
+    print(f"source_mode={stats['source_mode']}")
+    print(f"wrote {config.cache_dir}/{{train,val,test}}.npz and outputs/dataset_stats.json")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Build the argparse command tree."""
 
@@ -96,6 +127,10 @@ def build_parser() -> argparse.ArgumentParser:
     query = subparsers.add_parser("query", help="query the archive and list scenes")
     query.add_argument("--config", default="configs/default.yaml")
     query.set_defaults(func=command_query)
+
+    prep = subparsers.add_parser("prep", help="build feature stacks and tile caches")
+    prep.add_argument("--config", default="configs/default.yaml")
+    prep.set_defaults(func=command_prep)
     return parser
 
 

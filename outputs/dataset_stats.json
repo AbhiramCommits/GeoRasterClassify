@@ -1,0 +1,199 @@
+{
+  "source_mode": "local_synthetic",
+  "fallback_reason": "STAC Sentinel-2 L2A scenes carry no land-surface labels; using the labelled local synthetic archive",
+  "split_policy": "scene-disjoint: every scene (and all of its overlapping tiles) belongs to exactly one of train/val/test",
+  "n_scenes": 6,
+  "scene_ids": [
+    "scene_000",
+    "scene_001",
+    "scene_002",
+    "scene_003",
+    "scene_004",
+    "scene_005"
+  ],
+  "feature_names": [
+    "B02_norm",
+    "B03_norm",
+    "B04_norm",
+    "B08_norm",
+    "B11_norm",
+    "B12_norm",
+    "NDVI",
+    "NDWI",
+    "NDBI",
+    "BSI"
+  ],
+  "n_features": 10,
+  "feature_stack_shape": [
+    10,
+    512,
+    512
+  ],
+  "tile_size": 64,
+  "tile_stride": 64,
+  "crs": "EPSG:32615",
+  "splits": {
+    "train": {
+      "scenes": [
+        "scene_002",
+        "scene_003",
+        "scene_004",
+        "scene_005"
+      ],
+      "n_tiles": 248,
+      "tile_shape": [
+        64,
+        64
+      ],
+      "n_features": 10,
+      "class_pixel_counts": {
+        "water": 66103,
+        "vegetation": 330675,
+        "bare_earth": 276578,
+        "built_up": 304853,
+        "haul_road": 34358
+      }
+    },
+    "val": {
+      "scenes": [
+        "scene_001"
+      ],
+      "n_tiles": 61,
+      "tile_shape": [
+        64,
+        64
+      ],
+      "n_features": 10,
+      "class_pixel_counts": {
+        "water": 25056,
+        "vegetation": 82875,
+        "bare_earth": 61160,
+        "built_up": 62351,
+        "haul_road": 17720
+      }
+    },
+    "test": {
+      "scenes": [
+        "scene_000"
+      ],
+      "n_tiles": 64,
+      "tile_shape": [
+        64,
+        64
+      ],
+      "n_features": 10,
+      "class_pixel_counts": {
+        "water": 19800,
+        "vegetation": 82116,
+        "bare_earth": 81194,
+        "built_up": 73620,
+        "haul_road": 5414
+      }
+    }
+  },
+  "total_class_pixel_counts": {
+    "water": 110959,
+    "vegetation": 495666,
+    "bare_earth": 418932,
+    "built_up": 440824,
+    "haul_road": 57492
+  },
+  "scenes": {
+    "scene_002": {
+      "split": "train",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 64,
+      "class_pixel_counts": {
+        "water": 15499,
+        "vegetation": 95255,
+        "bare_earth": 64056,
+        "built_up": 81645,
+        "haul_road": 5689
+      },
+      "cloud_cover": 0.0
+    },
+    "scene_003": {
+      "split": "train",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 62,
+      "class_pixel_counts": {
+        "water": 24160,
+        "vegetation": 78637,
+        "bare_earth": 59801,
+        "built_up": 78572,
+        "haul_road": 15442
+      },
+      "cloud_cover": 2.11
+    },
+    "scene_004": {
+      "split": "train",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 64,
+      "class_pixel_counts": {
+        "water": 16885,
+        "vegetation": 83453,
+        "bare_earth": 74013,
+        "built_up": 78610,
+        "haul_road": 9183
+      },
+      "cloud_cover": 0.0
+    },
+    "scene_005": {
+      "split": "train",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 58,
+      "class_pixel_counts": {
+        "water": 11951,
+        "vegetation": 80776,
+        "bare_earth": 80400,
+        "built_up": 69386,
+        "haul_road": 4232
+      },
+      "cloud_cover": 5.87
+    },
+    "scene_001": {
+      "split": "val",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 61,
+      "class_pixel_counts": {
+        "water": 27054,
+        "vegetation": 86854,
+        "bare_earth": 61650,
+        "built_up": 62351,
+        "haul_road": 17921
+      },
+      "cloud_cover": 2.41
+    },
+    "scene_000": {
+      "split": "test",
+      "shape": [
+        512,
+        512
+      ],
+      "n_tiles": 64,
+      "class_pixel_counts": {
+        "water": 19800,
+        "vegetation": 82116,
+        "bare_earth": 81194,
+        "built_up": 73620,
+        "haul_road": 5414
+      },
+      "cloud_cover": 0.0
+    }
+  }
+}
