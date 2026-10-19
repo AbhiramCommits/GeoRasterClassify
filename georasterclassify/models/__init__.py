@@ -1,0 +1,1 @@
+"""Classifiers used by GeoRasterClassify."""

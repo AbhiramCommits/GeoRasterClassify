@@ -12,6 +12,7 @@ from typing import Any
 from georasterclassify.archive import query_scenes, scene_shape
 from georasterclassify.config import PipelineConfig
 from georasterclassify.preprocess import make_datasets
+from georasterclassify.train import train_models
 
 LOGGER = logging.getLogger(__name__)
 
@@ -117,6 +118,19 @@ def command_prep(args: argparse.Namespace) -> int:
     return 0
 
 
+def command_train(args: argparse.Namespace) -> int:
+    """Train the requested model(s) and log wall-clock time and capacity."""
+
+    config = _load_config(args)
+    try:
+        log = train_models(config, args.model)
+    except FileNotFoundError as exc:
+        print(str(exc))
+        return 1
+    print(f"trained: {', '.join(sorted(log['models']))}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Build the argparse command tree."""
 
@@ -131,6 +145,11 @@ def build_parser() -> argparse.ArgumentParser:
     prep = subparsers.add_parser("prep", help="build feature stacks and tile caches")
     prep.add_argument("--config", default="configs/default.yaml")
     prep.set_defaults(func=command_prep)
+
+    train = subparsers.add_parser("train", help="train Random Forest and/or CNN")
+    train.add_argument("--config", default="configs/default.yaml")
+    train.add_argument("--model", choices=["rf", "cnn", "both"], default="both")
+    train.set_defaults(func=command_train)
     return parser
 
 

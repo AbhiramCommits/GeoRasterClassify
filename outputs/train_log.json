@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-10-19T08:27:22.285155+00:00",
+  "data_mode": "local_synthetic",
+  "seed": 42,
+  "n_train_tiles": 248,
+  "n_val_tiles": 61,
+  "feature_names": [
+    "B02_norm",
+    "B03_norm",
+    "B04_norm",
+    "B08_norm",
+    "B11_norm",
+    "B12_norm",
+    "NDVI",
+    "NDWI",
+    "NDBI",
+    "BSI"
+  ],
+  "models": {
+    "rf": {
+      "artifact": "outputs/models/rf.joblib",
+      "train_seconds": 24.049,
+      "val_accuracy": 0.99876,
+      "n_estimators": 300,
+      "n_nodes": 59042,
+      "n_train_pixels": 100000,
+      "n_features": 10,
+      "model_size_bytes": 2031887,
+      "feature_importances": [
+        0.09780317680395485,
+        0.07681526555908746,
+        0.1268383296520145,
+        0.1945956689622517,
+        0.0879806063536953,
+        0.06923841577698965,
+        0.0586897166984575,
+        0.19444194774424944,
+        0.053067788815441844,
+        0.040529083633857745
+      ]
+    },
+    "cnn": {
+      "artifact": "outputs/models/cnn.keras",
+      "train_seconds": 166.093,
+      "val_accuracy": 0.998318,
+      "n_params": 120309,
+      "epochs_run": 30,
+      "best_val_loss": 0.01011,
+      "model_size_bytes": 1600798
+    }
+  }
+}
