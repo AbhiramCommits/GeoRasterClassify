@@ -9,8 +9,24 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from georasterclassify.archive import query_scenes, scene_shape
+import numpy as np
+
+from georasterclassify.archive import (
+    query_scenes,
+    read_scene_stack,
+    scene_shape,
+    search_local,
+)
 from georasterclassify.config import PipelineConfig
+from georasterclassify.evaluate import evaluate_models
+from georasterclassify.predict import (
+    load_prediction_model,
+    make_scene_overview,
+    predict_scene,
+    prediction_to_geojson,
+    verify_georeferencing,
+    write_prediction_raster,
+)
 from georasterclassify.preprocess import make_datasets
 from georasterclassify.train import train_models
 
@@ -131,6 +147,81 @@ def command_train(args: argparse.Namespace) -> int:
     return 0
 
 
+def command_evaluate(args: argparse.Namespace) -> int:
+    """Evaluate both trained models and write metrics plus all figures."""
+
+    config = _load_config(args)
+    try:
+        results = evaluate_models(config)
+    except FileNotFoundError as exc:
+        print(str(exc))
+        return 1
+    print(f"data_mode={results['data_mode']}  test_scenes={results['test_scenes']}")
+    print(f"majority-class baseline accuracy: {results['baseline_majority_accuracy']:.4f}")
+    for name, metrics in results["models"].items():
+        print(
+            f"{name.upper():<3} accuracy={metrics['overall_accuracy']:.4f} "
+            f"macro_f1={metrics['macro_f1']:.4f} kappa={metrics['cohen_kappa']:.4f} "
+            f"inference={metrics['inference_ms_per_megapixel']:.1f} ms/MP"
+        )
+        for class_label, values in metrics["per_class"].items():
+            print(
+                f"    {class_label:<11} P={values['precision']:.4f} "
+                f"R={values['recall']:.4f} F1={values['f1']:.4f} n={values['support']}"
+            )
+    print("top RF features:")
+    for item in results["models"]["rf"].get("top_features", []):
+        print(f"    {item['name']:<10} {item['importance']:.4f}")
+    print(f"best_model={results['best_model']}")
+    print(f"wrote {config.out_dir / 'metrics.json'} and figures in {config.figures_dir}")
+    return 0
+
+
+def command_predict(args: argparse.Namespace) -> int:
+    """Predict one scene, verify georeferencing, and export GeoJSON plus overview."""
+
+    config = _load_config(args)
+    stats_path = config.out_dir / "dataset_stats.json"
+    scene_id = args.scene
+    if scene_id is None and stats_path.exists():
+        stats = json.loads(stats_path.read_text())
+        test_scenes = stats.get("splits", {}).get("test", {}).get("scenes", [])
+        scene_id = test_scenes[0] if test_scenes else None
+    scenes = search_local(config.archive_dir, config)
+    if not scenes:
+        print("No local scenes found; run prep or the synthetic generator first.")
+        return 1
+    scene = next((item for item in scenes if item.id == scene_id), scenes[0])
+    try:
+        model, model_name = load_prediction_model(config, args.model)
+    except (FileNotFoundError, ValueError) as exc:
+        print(str(exc))
+        return 1
+
+    prediction, profile = predict_scene(model, scene, config, model_name=model_name)
+    raster_path = config.predictions_dir / f"{scene.id}_pred.tif"
+    write_prediction_raster(prediction, profile, raster_path)
+    checks = verify_georeferencing(raster_path, next(iter(scene.asset_hrefs.values())))
+    geojson_path = config.predictions_dir / f"{scene.id}_pred.geojson"
+    polygon_summary = prediction_to_geojson(raster_path, geojson_path)
+    stack, _ = read_scene_stack(scene, config)
+    overview_path = make_scene_overview(
+        stack,
+        prediction,
+        config.figures_dir / "scene_overview.png",
+        config.bands,
+        title=f"{scene.id} - {model_name.upper()} prediction",
+    )
+    print(f"model={model_name} scene={scene.id} shape={prediction.shape}")
+    print(f"valid pixels: {int(np.count_nonzero(prediction != 255)):,}")
+    print(f"georeferencing: {checks}")
+    print(f"polygon areas (m^2): {polygon_summary['areas_m2']}")
+    print(
+        f"wrote {raster_path}, {geojson_path}, and {overview_path}"
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Build the argparse command tree."""
 
@@ -150,6 +241,16 @@ def build_parser() -> argparse.ArgumentParser:
     train.add_argument("--config", default="configs/default.yaml")
     train.add_argument("--model", choices=["rf", "cnn", "both"], default="both")
     train.set_defaults(func=command_train)
+
+    evaluate = subparsers.add_parser("evaluate", help="evaluate RF and CNN on the test split")
+    evaluate.add_argument("--config", default="configs/default.yaml")
+    evaluate.set_defaults(func=command_evaluate)
+
+    predict = subparsers.add_parser("predict", help="predict a scene and export GeoTIFF/GeoJSON")
+    predict.add_argument("--config", default="configs/default.yaml")
+    predict.add_argument("--model", choices=["rf", "cnn", "best"], default="best")
+    predict.add_argument("--scene", default=None, help="local scene id (default: first test scene)")
+    predict.set_defaults(func=command_predict)
     return parser
 
 

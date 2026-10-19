@@ -111,6 +111,28 @@ class CNNTrainResult:
     best_val_loss: float
 
 
+def load_cnn_model(path: str) -> keras.Model:
+    """Load a saved ``.keras`` model with the custom masked loss/metric registered."""
+
+    return keras.models.load_model(
+        path,
+        custom_objects={
+            "_masked_sparse_ce": _masked_sparse_ce,
+            "MaskedSparseCategoricalAccuracy": MaskedSparseCategoricalAccuracy,
+        },
+    )
+
+
+def predict_tiles(
+    model: keras.Model, features: np.ndarray, batch_size: int = 8
+) -> np.ndarray:
+    """Predict class ids (1..n_classes) for ``[N, C, H, W]`` feature tiles."""
+
+    channels_last = np.asarray(features, dtype=np.float32).transpose(0, 2, 3, 1)
+    probabilities = model.predict(channels_last, batch_size=batch_size, verbose=0)
+    return (np.argmax(probabilities, axis=-1) + 1).astype(np.uint8)
+
+
 def _to_channels_last(dataset: Mapping[str, np.ndarray]) -> tuple[np.ndarray, np.ndarray]:
     """Transpose ``[N,C,H,W]`` features to Keras ``[N,H,W,C]``."""
 

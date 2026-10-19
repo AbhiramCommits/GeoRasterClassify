@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-19T08:27:22.285155+00:00",
+  "generated_at": "2026-10-19T08:35:28.943837+00:00",
   "data_mode": "local_synthetic",
   "seed": 42,
   "n_train_tiles": 248,
@@ -19,7 +19,7 @@
   "models": {
     "rf": {
       "artifact": "outputs/models/rf.joblib",
-      "train_seconds": 24.049,
+      "train_seconds": 22.348,
       "val_accuracy": 0.99876,
       "n_estimators": 300,
       "n_nodes": 59042,
@@ -41,7 +41,7 @@
     },
     "cnn": {
       "artifact": "outputs/models/cnn.keras",
-      "train_seconds": 166.093,
+      "train_seconds": 176.803,
       "val_accuracy": 0.998318,
       "n_params": 120309,
       "epochs_run": 30,
