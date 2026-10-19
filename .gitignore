@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated rasters and caches (reproducible from the generator)
+data/archive/*.tif
+data/cache/*.npz
+outputs/models/*.joblib
+outputs/models/*.keras
+outputs/predictions/*.tif
+
+# OS noise
+.DS_Store

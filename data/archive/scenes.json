@@ -1,0 +1,237 @@
+{
+  "generator": "georasterclassify.synth",
+  "seed": 42,
+  "crs": "EPSG:32615",
+  "resolution": 10.0,
+  "n_scenes": 6,
+  "size": 512,
+  "band_order": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "nodata": -9999.0,
+  "label_nodata": 0,
+  "class_names": [
+    "water",
+    "vegetation",
+    "bare_earth",
+    "built_up",
+    "haul_road"
+  ],
+  "scenes": [
+    {
+      "id": "scene_000",
+      "datetime": "2025-06-01T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.67240489094783,
+        41.97028189358428,
+        -93.61012957669995,
+        42.01673847931951
+      ],
+      "cloud_cover": 0.0,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        444327.18582283583,
+        0.0,
+        -10.0,
+        4651814.978819394
+      ],
+      "image": "scene_000.tif",
+      "label": "scene_000_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    },
+    {
+      "id": "scene_001",
+      "datetime": "2025-06-06T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.68972993355838,
+        41.97420733380012,
+        -93.6274384641495,
+        42.02067308043
+      ],
+      "cloud_cover": 2.41,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        442896.2365469027,
+        0.0,
+        -10.0,
+        4652262.212432909
+      ],
+      "image": "scene_001.tif",
+      "label": "scene_001_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    },
+    {
+      "id": "scene_002",
+      "datetime": "2025-06-11T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.68058721995496,
+        41.97760964009992,
+        -93.61829889020115,
+        42.02407054395135
+      ],
+      "cloud_cover": 0.0,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        443656.18314908113,
+        0.0,
+        -10.0,
+        4652633.918151663
+      ],
+      "image": "scene_002.tif",
+      "label": "scene_002_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    },
+    {
+      "id": "scene_003",
+      "datetime": "2025-06-16T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.67465886466249,
+        41.97931373624714,
+        -93.61237306609492,
+        42.025771499783204
+      ],
+      "cloud_cover": 2.11,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        444148.46825483127,
+        0.0,
+        -10.0,
+        4652819.243009813
+      ],
+      "image": "scene_003.tif",
+      "label": "scene_003_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    },
+    {
+      "id": "scene_004",
+      "datetime": "2025-06-21T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.69005898234445,
+        41.97445937828469,
+        -93.62776703145683,
+        42.02092529860971
+      ],
+      "cloud_cover": 0.0,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        442869.21959032206,
+        0.0,
+        -10.0,
+        4652290.41596731
+      ],
+      "image": "scene_004.tif",
+      "label": "scene_004_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    },
+    {
+      "id": "scene_005",
+      "datetime": "2025-06-26T10:30:00+00:00",
+      "bbox_wgs84": [
+        -93.68808425984545,
+        41.976352466170376,
+        -93.62579184704506,
+        42.02281733890416
+      ],
+      "cloud_cover": 5.87,
+      "crs": "EPSG:32615",
+      "width": 512,
+      "height": 512,
+      "resolution": 10.0,
+      "transform": [
+        10.0,
+        0.0,
+        443034.399815987,
+        0.0,
+        -10.0,
+        4652499.289919438
+      ],
+      "image": "scene_005.tif",
+      "label": "scene_005_label.tif",
+      "band_order": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B11",
+        "B12"
+      ],
+      "nodata": -9999.0,
+      "label_nodata": 0
+    }
+  ]
+}
