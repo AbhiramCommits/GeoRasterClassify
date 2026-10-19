@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-10-19T08:22:24.719952+00:00",
+  "source_mode": "stac",
+  "fallback_reason": null,
+  "stac_error": null,
+  "n_scenes": 4,
+  "config": {
+    "bbox": [
+      -93.75,
+      41.92,
+      -93.55,
+      42.08
+    ],
+    "date_start": "2025-06-01",
+    "date_end": "2025-06-30",
+    "max_cloud_cover": 20.0,
+    "target_crs": "EPSG:32615",
+    "bands": [
+      "B02",
+      "B03",
+      "B04",
+      "B08",
+      "B11",
+      "B12"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S2B_15TVG_20250602_0_L2A",
+      "datetime": "2025-06-02T17:22:04.243000+00:00",
+      "bbox_wgs84": [
+        -94.216471,
+        41.458425,
+        -93.259099,
+        42.452389
+      ],
+      "cloud_cover": 11.290602,
+      "crs": "EPSG:32615",
+      "asset_hrefs": {
+        "B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B02.tif",
+        "B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B03.tif",
+        "B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B04.tif",
+        "B08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B08.tif",
+        "B11": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B11.tif",
+        "B12": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250602_0_L2A/B12.tif"
+      },
+      "band_indices": {
+        "B02": 1,
+        "B03": 1,
+        "B04": 1,
+        "B08": 1,
+        "B11": 1,
+        "B12": 1
+      },
+      "label_href": null,
+      "source": "stac",
+      "width": null,
+      "height": null,
+      "shape": [
+        10980,
+        10980
+      ]
+    },
+    {
+      "id": "S2B_15TVG_20250619_0_L2A",
+      "datetime": "2025-06-19T17:12:07.821000+00:00",
+      "bbox_wgs84": [
+        -94.216471,
+        41.457524,
+        -92.881318,
+        42.452621
+      ],
+      "cloud_cover": 0.007024,
+      "crs": "EPSG:32615",
+      "asset_hrefs": {
+        "B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B02.tif",
+        "B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B03.tif",
+        "B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B04.tif",
+        "B08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B08.tif",
+        "B11": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B11.tif",
+        "B12": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250619_0_L2A/B12.tif"
+      },
+      "band_indices": {
+        "B02": 1,
+        "B03": 1,
+        "B04": 1,
+        "B08": 1,
+        "B11": 1,
+        "B12": 1
+      },
+      "label_href": null,
+      "source": "stac",
+      "width": null,
+      "height": null,
+      "shape": [
+        10980,
+        10980
+      ]
+    },
+    {
+      "id": "S2B_15TVG_20250622_0_L2A",
+      "datetime": "2025-06-22T17:22:04.627000+00:00",
+      "bbox_wgs84": [
+        -94.216471,
+        41.458425,
+        -93.25545,
+        42.452398
+      ],
+      "cloud_cover": 0.206303,
+      "crs": "EPSG:32615",
+      "asset_hrefs": {
+        "B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B02.tif",
+        "B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B03.tif",
+        "B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B04.tif",
+        "B08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B08.tif",
+        "B11": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B11.tif",
+        "B12": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2B_15TVG_20250622_0_L2A/B12.tif"
+      },
+      "band_indices": {
+        "B02": 1,
+        "B03": 1,
+        "B04": 1,
+        "B08": 1,
+        "B11": 1,
+        "B12": 1
+      },
+      "label_href": null,
+      "source": "stac",
+      "width": null,
+      "height": null,
+      "shape": [
+        10980,
+        10980
+      ]
+    },
+    {
+      "id": "S2C_15TVG_20250627_0_L2A",
+      "datetime": "2025-06-27T17:22:24.394000+00:00",
+      "bbox_wgs84": [
+        -94.216471,
+        41.458425,
+        -93.267125,
+        42.452371
+      ],
+      "cloud_cover": 3.519638,
+      "crs": "EPSG:32615",
+      "asset_hrefs": {
+        "B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B02.tif",
+        "B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B03.tif",
+        "B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B04.tif",
+        "B08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B08.tif",
+        "B11": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B11.tif",
+        "B12": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/T/VG/2025/6/S2C_15TVG_20250627_0_L2A/B12.tif"
+      },
+      "band_indices": {
+        "B02": 1,
+        "B03": 1,
+        "B04": 1,
+        "B08": 1,
+        "B11": 1,
+        "B12": 1
+      },
+      "label_href": null,
+      "source": "stac",
+      "width": null,
+      "height": null,
+      "shape": [
+        10980,
+        10980
+      ]
+    }
+  ]
+}
