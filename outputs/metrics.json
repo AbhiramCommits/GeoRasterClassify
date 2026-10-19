@@ -111,12 +111,12 @@
         ]
       ],
       "n_valid_pixels": 262144,
-      "inference_seconds": 1.53694,
+      "inference_seconds": 0.717386,
       "inference_megapixels": 0.262144,
-      "inference_seconds_per_megapixel": 5.862959,
-      "inference_ms_per_megapixel": 5862.959,
+      "inference_seconds_per_megapixel": 2.73661,
+      "inference_ms_per_megapixel": 2736.61,
       "model_size_bytes": 2031887,
-      "train_seconds": 22.348,
+      "train_seconds": 41.935,
       "top_features": [
         {
           "name": "B08_norm",
@@ -251,12 +251,12 @@
         ]
       ],
       "n_valid_pixels": 262144,
-      "inference_seconds": 0.924391,
+      "inference_seconds": 0.372959,
       "inference_megapixels": 0.262144,
-      "inference_seconds_per_megapixel": 3.526273,
-      "inference_ms_per_megapixel": 3526.273,
+      "inference_seconds_per_megapixel": 1.422727,
+      "inference_ms_per_megapixel": 1422.727,
       "model_size_bytes": 1600798,
-      "train_seconds": 176.803
+      "train_seconds": 156.045
     }
   },
   "baseline_majority_accuracy": 0.3132476806640625,
