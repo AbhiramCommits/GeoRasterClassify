@@ -188,9 +188,15 @@ to COG keys or an `image` key plus `band_order`. A sidecar needs `id`, `datetime
 
 ## What I learned
 
-- TODO
-- TODO
-- TODO
+- **A near-perfect synthetic score told me nothing.** Both models scored above 0.998 on synthetic scenes. On real imagery the
+  CNN got 0.864 and the Random Forest 0.681.
+- **Synthetic data can pick the wrong model.** The Random Forest won there and lost clearly on real data.
+- **I always need a simple baseline.** Guessing the most common class already gets 0.650, so the Random Forest's 0.681 is barely
+  an improvement.
+- **Accuracy hides rare classes.** The CNN has the better accuracy but finds only 9.6% of the vegetation, because sparse desert
+  shrub looks like bare ground at 10 m.
+- **Labels are not the truth.** Two yearly editions of the label map disagree on 11% of the test pixels, so part of the error is
+  not the model's.
 
 ## Data and licence
 
