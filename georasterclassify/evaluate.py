@@ -63,9 +63,11 @@ def compute_metrics(
         }
         for name in CLASS_NAMES
     }
+    # Average over the classes the labels contain; real labels have no haul roads.
+    present = [class_id for class_id in CLASS_IDS if np.any(truth == class_id)]
     return {
         "overall_accuracy": float(accuracy_score(truth, predicted)),
-        "macro_f1": float(f1_score(truth, predicted, labels=list(CLASS_IDS), average="macro")),
+        "macro_f1": float(f1_score(truth, predicted, labels=present, average="macro")),
         "cohen_kappa": float(cohen_kappa_score(truth, predicted)),
         "per_class": per_class,
         "confusion_matrix": matrix.astype(int).tolist(),

@@ -1,0 +1,644 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "majority_accuracy": {
+    "mean": 0.6499,
+    "min": 0.5932,
+    "max": 0.6969
+  },
+  "models": {
+    "rf": {
+      "overall_accuracy": {
+        "mean": 0.6813,
+        "min": 0.6244,
+        "max": 0.7387
+      },
+      "macro_f1": {
+        "mean": 0.5569,
+        "min": 0.4759,
+        "max": 0.6805
+      },
+      "cohen_kappa": {
+        "mean": 0.4783,
+        "min": 0.4354,
+        "max": 0.5523
+      },
+      "per_class_f1": {
+        "water": {
+          "mean": 0.5597,
+          "min": 0.2396,
+          "max": 0.9777
+        },
+        "vegetation": {
+          "mean": 0.3067,
+          "min": 0.2411,
+          "max": 0.4191
+        },
+        "bare_earth": {
+          "mean": 0.7197,
+          "min": 0.6329,
+          "max": 0.8094
+        },
+        "built_up": {
+          "mean": 0.6413,
+          "min": 0.0493,
+          "max": 0.8977
+        }
+      },
+      "pooled_per_class": {
+        "water": {
+          "precision": 0.9378,
+          "recall": 0.9614,
+          "pixels": 422514
+        },
+        "vegetation": {
+          "precision": 0.2296,
+          "recall": 0.5188,
+          "pixels": 885529
+        },
+        "bare_earth": {
+          "precision": 0.9047,
+          "recall": 0.6104,
+          "pixels": 5569986
+        },
+        "built_up": {
+          "precision": 0.6601,
+          "recall": 0.9268,
+          "pixels": 1697807
+        }
+      },
+      "pooled_confusion_matrix": {
+        "classes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rows_true": [
+          [
+            406201,
+            3107,
+            2513,
+            10693,
+            0
+          ],
+          [
+            3478,
+            459396,
+            310143,
+            112512,
+            0
+          ],
+          [
+            8975,
+            1473969,
+            3400089,
+            686953,
+            0
+          ],
+          [
+            14493,
+            64209,
+            45658,
+            1573447,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "cnn": {
+      "overall_accuracy": {
+        "mean": 0.8641,
+        "min": 0.822,
+        "max": 0.9277
+      },
+      "macro_f1": {
+        "mean": 0.6257,
+        "min": 0.5158,
+        "max": 0.787
+      },
+      "cohen_kappa": {
+        "mean": 0.6965,
+        "min": 0.5365,
+        "max": 0.8388
+      },
+      "per_class_f1": {
+        "water": {
+          "mean": 0.6475,
+          "min": 0.1588,
+          "max": 0.9912
+        },
+        "vegetation": {
+          "mean": 0.1997,
+          "min": 0.0365,
+          "max": 0.2953
+        },
+        "bare_earth": {
+          "mean": 0.9089,
+          "min": 0.886,
+          "max": 0.9542
+        },
+        "built_up": {
+          "mean": 0.7465,
+          "min": 0.1532,
+          "max": 0.9374
+        }
+      },
+      "pooled_per_class": {
+        "water": {
+          "precision": 0.976,
+          "recall": 0.9703,
+          "pixels": 422514
+        },
+        "vegetation": {
+          "precision": 0.65,
+          "recall": 0.0964,
+          "pixels": 885529
+        },
+        "bare_earth": {
+          "precision": 0.8488,
+          "recall": 0.9785,
+          "pixels": 5569986
+        },
+        "built_up": {
+          "precision": 0.913,
+          "recall": 0.862,
+          "pixels": 1697807
+        }
+      },
+      "pooled_confusion_matrix": {
+        "classes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rows_true": [
+          [
+            409950,
+            1975,
+            5829,
+            4760,
+            0
+          ],
+          [
+            1260,
+            85351,
+            752339,
+            46579,
+            0
+          ],
+          [
+            3120,
+            28303,
+            5450489,
+            88074,
+            0
+          ],
+          [
+            5706,
+            15687,
+            212954,
+            1463460,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "rf_unscaled_reflectance": {
+    "overall_accuracy": {
+      "mean": 0.7557,
+      "min": 0.688,
+      "max": 0.7938
+    },
+    "macro_f1": {
+      "mean": 0.6359,
+      "min": 0.5368,
+      "max": 0.732
+    },
+    "cohen_kappa": {
+      "mean": 0.5824,
+      "min": 0.4996,
+      "max": 0.6425
+    },
+    "per_class_f1": {
+      "water": {
+        "mean": 0.6473,
+        "min": 0.3191,
+        "max": 0.9867
+      },
+      "vegetation": {
+        "mean": 0.4317,
+        "min": 0.3284,
+        "max": 0.554
+      },
+      "bare_earth": {
+        "mean": 0.8041,
+        "min": 0.7148,
+        "max": 0.8483
+      },
+      "built_up": {
+        "mean": 0.6604,
+        "min": 0.1069,
+        "max": 0.8791
+      }
+    },
+    "pooled_per_class": {
+      "water": {
+        "precision": 0.9489,
+        "recall": 0.9679,
+        "pixels": 422514
+      },
+      "vegetation": {
+        "precision": 0.3379,
+        "recall": 0.6604,
+        "pixels": 885529
+      },
+      "bare_earth": {
+        "precision": 0.9329,
+        "recall": 0.7134,
+        "pixels": 5569986
+      },
+      "built_up": {
+        "precision": 0.7007,
+        "recall": 0.8893,
+        "pixels": 1697807
+      }
+    },
+    "pooled_confusion_matrix": {
+      "classes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rows_true": [
+        [
+          408944,
+          1343,
+          788,
+          11439,
+          0
+        ],
+        [
+          3515,
+          584781,
+          200538,
+          96695,
+          0
+        ],
+        [
+          5296,
+          1054217,
+          3973639,
+          536834,
+          0
+        ],
+        [
+          13214,
+          90231,
+          84485,
+          1509877,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "groups": {
+    "rf": {
+      "inside_patches": {
+        "pixels": 7102234,
+        "accuracy": 0.7132
+      },
+      "class_edges": {
+        "pixels": 1473602,
+        "accuracy": 0.5253
+      },
+      "editions_agree": {
+        "pixels": 7635982,
+        "accuracy": 0.6999
+      },
+      "editions_disagree": {
+        "pixels": 939854,
+        "accuracy": 0.5265
+      },
+      "inside_and_agree": {
+        "pixels": 6659222,
+        "accuracy": 0.7224
+      }
+    },
+    "cnn": {
+      "inside_patches": {
+        "pixels": 7102234,
+        "accuracy": 0.9201
+      },
+      "class_edges": {
+        "pixels": 1473602,
+        "accuracy": 0.5933
+      },
+      "editions_agree": {
+        "pixels": 7635982,
+        "accuracy": 0.8944
+      },
+      "editions_disagree": {
+        "pixels": 939854,
+        "accuracy": 0.6166
+      },
+      "inside_and_agree": {
+        "pixels": 6659222,
+        "accuracy": 0.93
+      }
+    }
+  },
+  "clouds": {
+    "rf": {
+      "hidden_pixels": {
+        "pixels": 476268,
+        "accuracy": 0.1255
+      },
+      "hidden_pixels_on_clear_date": {
+        "pixels": 476268,
+        "accuracy": 0.6713
+      },
+      "visible_pixels": {
+        "pixels": 8099568,
+        "accuracy": 0.6897
+      },
+      "visible_pixels_on_clear_date": {
+        "pixels": 8099568,
+        "accuracy": 0.6814
+      }
+    },
+    "cnn": {
+      "hidden_pixels": {
+        "pixels": 476268,
+        "accuracy": 0.7621
+      },
+      "hidden_pixels_on_clear_date": {
+        "pixels": 476268,
+        "accuracy": 0.9124
+      },
+      "visible_pixels": {
+        "pixels": 8099568,
+        "accuracy": 0.8273
+      },
+      "visible_pixels_on_clear_date": {
+        "pixels": 8099568,
+        "accuracy": 0.8611
+      }
+    },
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "trained_on_synthetic": {
+    "rf": {
+      "overall_accuracy": {
+        "mean": 0.291,
+        "min": 0.2504,
+        "max": 0.3424
+      },
+      "macro_f1": {
+        "mean": 0.2394,
+        "min": 0.1922,
+        "max": 0.3027
+      },
+      "cohen_kappa": {
+        "mean": 0.0844,
+        "min": 0.0244,
+        "max": 0.1555
+      },
+      "per_class_f1": {
+        "water": {
+          "mean": 0.2251,
+          "min": 0.008,
+          "max": 0.6151
+        },
+        "vegetation": {
+          "mean": 0.1395,
+          "min": 0.0228,
+          "max": 0.243
+        },
+        "bare_earth": {
+          "mean": 0.3788,
+          "min": 0.2991,
+          "max": 0.4336
+        },
+        "built_up": {
+          "mean": 0.214,
+          "min": 0.0026,
+          "max": 0.3511
+        }
+      },
+      "pooled_per_class": {
+        "water": {
+          "precision": 0.1545,
+          "recall": 0.9745,
+          "pixels": 422514
+        },
+        "vegetation": {
+          "precision": 0.2792,
+          "recall": 0.0781,
+          "pixels": 885529
+        },
+        "bare_earth": {
+          "precision": 0.8786,
+          "recall": 0.2447,
+          "pixels": 5569986
+        },
+        "built_up": {
+          "precision": 0.1726,
+          "recall": 0.3827,
+          "pixels": 1697807
+        }
+      },
+      "pooled_confusion_matrix": {
+        "classes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rows_true": [
+          [
+            411733,
+            747,
+            857,
+            6816,
+            2361
+          ],
+          [
+            305520,
+            69203,
+            123325,
+            376664,
+            10817
+          ],
+          [
+            1151085,
+            34296,
+            1363194,
+            2730436,
+            290975
+          ],
+          [
+            796992,
+            143644,
+            64178,
+            649739,
+            43254
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "cnn": {
+      "overall_accuracy": {
+        "mean": 0.2177,
+        "min": 0.1598,
+        "max": 0.3116
+      },
+      "macro_f1": {
+        "mean": 0.209,
+        "min": 0.1585,
+        "max": 0.2989
+      },
+      "cohen_kappa": {
+        "mean": 0.0283,
+        "min": -0.0583,
+        "max": 0.1685
+      },
+      "per_class_f1": {
+        "water": {
+          "mean": 0.2156,
+          "min": 0.0083,
+          "max": 0.5662
+        },
+        "vegetation": {
+          "mean": 0.2484,
+          "min": 0.1851,
+          "max": 0.3032
+        },
+        "bare_earth": {
+          "mean": 0.2577,
+          "min": 0.1815,
+          "max": 0.3502
+        },
+        "built_up": {
+          "mean": 0.1144,
+          "min": 0.0022,
+          "max": 0.1819
+        }
+      },
+      "pooled_per_class": {
+        "water": {
+          "precision": 0.157,
+          "recall": 0.9646,
+          "pixels": 422514
+        },
+        "vegetation": {
+          "precision": 0.2203,
+          "recall": 0.3025,
+          "pixels": 885529
+        },
+        "bare_earth": {
+          "precision": 0.75,
+          "recall": 0.1573,
+          "pixels": 5569986
+        },
+        "built_up": {
+          "precision": 0.0932,
+          "recall": 0.1839,
+          "pixels": 1697807
+        }
+      },
+      "pooled_confusion_matrix": {
+        "classes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rows_true": [
+          [
+            407552,
+            5887,
+            3350,
+            2990,
+            2735
+          ],
+          [
+            244323,
+            267838,
+            53195,
+            315166,
+            5007
+          ],
+          [
+            1256048,
+            529093,
+            875953,
+            2720792,
+            188100
+          ],
+          [
+            687414,
+            413166,
+            235500,
+            312185,
+            49542
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

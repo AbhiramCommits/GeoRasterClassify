@@ -274,7 +274,8 @@ def query_scenes(config: PipelineConfig, require_labels: bool = False) -> QueryR
 
     mode = config.archive_mode
     if mode == "local":
-        return QueryResult(search_local(config.archive_dir, config), "local_synthetic")
+        source = load_manifest(config.archive_dir).get("source_mode", "local_synthetic")
+        return QueryResult(search_local(config.archive_dir, config), source)
     if mode == "s3":
         bucket, prefix = _s3_location(config)
         return QueryResult(search_s3(bucket, prefix, config), "s3")

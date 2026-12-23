@@ -1,0 +1,930 @@
+{
+  "source_mode": "sentinel2_worldcover2021",
+  "attribution": [
+    "Contains modified Copernicus Sentinel data 2021",
+    "(c) ESA WorldCover project / Contains modified Copernicus Sentinel data processed by ESA WorldCover consortium, CC BY 4.0"
+  ],
+  "crs": "EPSG:32611",
+  "resolution": 10.0,
+  "size": 512,
+  "block_gap_m": 5120.0,
+  "band_order": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "nodata": -9999.0,
+  "label_nodata": 0,
+  "class_names": [
+    "water",
+    "vegetation",
+    "bare_earth",
+    "built_up",
+    "haul_road"
+  ],
+  "scenes": [
+    {
+      "id": "block_r0c0",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.31134654346788,
+        36.37267602872955,
+        -115.2532615096332,
+        36.41963477319815
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c0.tif",
+      "label": "block_r0c0_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 1123,
+        "bare_earth": 261021,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c1",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.19724351460039,
+        36.37095376839856,
+        -115.13909586609684,
+        36.41796416857637
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c1.tif",
+      "label": "block_r0c1_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 8,
+        "vegetation": 120779,
+        "bare_earth": 141357,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c2",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.08315017242145,
+        36.36912262486373,
+        -115.02494023838666,
+        36.41618448338942
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c2.tif",
+      "label": "block_r0c2_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 97644,
+        "bare_earth": 164500,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c3",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.96906712840548,
+        36.367182629238904,
+        -114.910795239232,
+        36.41429574790413
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c3.tif",
+      "label": "block_r0c3_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 654,
+        "vegetation": 13833,
+        "bare_earth": 233064,
+        "built_up": 14593,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c4",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.85499499368125,
+        36.365133814481716,
+        -114.79666148100507,
+        36.41229799423635
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c4.tif",
+      "label": "block_r0c4_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.444061279296875,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 3903,
+        "bare_earth": 141833,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c5",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.74093437901158,
+        36.36297621539191,
+        -114.68253957570022,
+        36.41019125634949
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c5.tif",
+      "label": "block_r0c5_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.039642333984375,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 17500,
+        "bare_earth": 234252,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c6",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.62688589477303,
+        36.36070986860977,
+        -114.5684301349137,
+        36.40797557005291
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c6.tif",
+      "label": "block_r0c6_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.09466552734375,
+      "class_pixels": {
+        "water": 5,
+        "vegetation": 22831,
+        "bare_earth": 214492,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c7",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.51285015093548,
+        36.35833481261428,
+        -114.4543337698232,
+        36.40565097300013
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c7.tif",
+      "label": "block_r0c7_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.067474365234375,
+      "class_pixels": {
+        "water": 13,
+        "vegetation": 41179,
+        "bare_earth": 203237,
+        "built_up": 27,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r0c8",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.39882775704183,
+        36.35585108772144,
+        -114.34025109116747,
+        36.403217504687156
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r0c8.tif",
+      "label": "block_r0c8_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.018768310546875,
+      "class_pixels": {
+        "water": 111884,
+        "vegetation": 14176,
+        "bare_earth": 131160,
+        "built_up": 4,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c0",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.31333703796732,
+        36.28040072383202,
+        -115.25532385800787,
+        36.327357482998984
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c0.tif",
+      "label": "block_r1c0_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 257,
+        "vegetation": 12758,
+        "bare_earth": 58042,
+        "built_up": 191087,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c1",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.19936833600894,
+        36.2786842299367,
+        -115.14129282467722,
+        36.32569246909844
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c1.tif",
+      "label": "block_r1c1_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 103,
+        "vegetation": 10843,
+        "bare_earth": 166861,
+        "built_up": 84337,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c2",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.08540927569199,
+        36.276859217123246,
+        -115.02727176053958,
+        36.32391873941405
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c2.tif",
+      "label": "block_r1c2_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 2,
+        "vegetation": 351,
+        "bare_earth": 254897,
+        "built_up": 6894,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c3",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.97146046565415,
+        36.27492571635087,
+        -114.91326127547893,
+        36.32203632406212
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c3.tif",
+      "label": "block_r1c3_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0761260986328125,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 424,
+        "bare_earth": 238164,
+        "built_up": 3600,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c4",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.85752251419048,
+        36.27288376041339,
+        -114.79926197902502,
+        36.32004525499886
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c4.tif",
+      "label": "block_r1c4_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.4293365478515625,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 2183,
+        "bare_earth": 147413,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c5",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.7435960292332,
+        36.270733383937674,
+        -114.68527448033295,
+        36.31794556601885
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c5.tif",
+      "label": "block_r1c5_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.2497100830078125,
+      "class_pixels": {
+        "water": 24,
+        "vegetation": 43000,
+        "bare_earth": 153660,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c6",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.62968161833129,
+        36.268474623381955,
+        -114.57129938816306,
+        36.315737292753475
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c6.tif",
+      "label": "block_r1c6_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0229034423828125,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 3412,
+        "bare_earth": 252728,
+        "built_up": 0,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c7",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.51577988863058,
+        36.2661075170341,
+        -114.4573373108606,
+        36.31342047266916
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c7.tif",
+      "label": "block_r1c7_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 22985,
+        "bare_earth": 238798,
+        "built_up": 361,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r1c8",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.40189144685345,
+        36.263632105009876,
+        -114.34338885633555,
+        36.31099514506567
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r1c8.tif",
+      "label": "block_r1c8_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0359649658203125,
+      "class_pixels": {
+        "water": 62260,
+        "vegetation": 7561,
+        "bare_earth": 182894,
+        "built_up": 1,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c0",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.31531849973516,
+        36.18812389151647,
+        -115.2573768473552,
+        36.235078670759165
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c0.tif",
+      "label": "block_r2c0_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 2526,
+        "vegetation": 30842,
+        "bare_earth": 12659,
+        "built_up": 216117,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c1",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.20148351572236,
+        36.186413150725826,
+        -115.14347981400893,
+        36.23341923463149
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c1.tif",
+      "label": "block_r2c1_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 54,
+        "vegetation": 6451,
+        "bare_earth": 57310,
+        "built_up": 198329,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c2",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.08765812862623,
+        36.18459425446335,
+        -115.02959270355646,
+        36.23165144665904
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c2.tif",
+      "label": "block_r2c2_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 4.57763671875e-05,
+      "class_pixels": {
+        "water": 128,
+        "vegetation": 10221,
+        "bare_earth": 74048,
+        "built_up": 177735,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c3",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.97384294426814,
+        36.1826672335345,
+        -114.91571612305671,
+        36.22977533680851
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c3.tif",
+      "label": "block_r2c3_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.1980133056640625,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 9812,
+        "bare_earth": 199784,
+        "built_up": 640,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c4",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.86003856812955,
+        36.180632120570245,
+        -114.80185067921727,
+        36.22779093687733
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c4.tif",
+      "label": "block_r2c4_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.3221435546875,
+      "class_pixels": {
+        "water": 0,
+        "vegetation": 1053,
+        "bare_earth": 176639,
+        "built_up": 4,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c5",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.7462456053322,
+        36.17848895002548,
+        -114.68799697837433,
+        36.225698280492196
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c5.tif",
+      "label": "block_r2c5_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.00390625,
+      "class_pixels": {
+        "water": 33,
+        "vegetation": 32305,
+        "bare_earth": 228648,
+        "built_up": 134,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c6",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.63246466061776,
+        36.17623775817745,
+        -114.57415562647245,
+        36.22349740310753
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c6.tif",
+      "label": "block_r2c6_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 95,
+        "vegetation": 20724,
+        "bare_earth": 241282,
+        "built_up": 43,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c7",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.51869633832813,
+        36.17387858312398,
+        -114.46032722904465,
+        36.2211883420037
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c7.tif",
+      "label": "block_r2c7_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 98,
+        "vegetation": 49747,
+        "bare_earth": 212295,
+        "built_up": 4,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r2c8",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.40494124238528,
+        36.17141146478169,
+        -114.34651239119236,
+        36.218771136285326
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r2c8.tif",
+      "label": "block_r2c8_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0068511962890625,
+      "class_pixels": {
+        "water": 53197,
+        "vegetation": 62697,
+        "bare_earth": 144449,
+        "built_up": 5,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c0",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.31729097067748,
+        36.09584553377438,
+        -115.25942052114699,
+        36.14279833842783
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c0.tif",
+      "label": "block_r3c0_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 1374,
+        "vegetation": 16309,
+        "bare_earth": 28588,
+        "built_up": 215873,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c1",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.20358909846583,
+        36.09414053283415,
+        -115.14565688039164,
+        36.141144467199254
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c1.tif",
+      "label": "block_r3c1_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 3858,
+        "vegetation": 18759,
+        "bare_earth": 20558,
+        "built_up": 218969,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c2",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -115.08989677876585,
+        36.092327739033834,
+        -115.03190311656208,
+        36.13938260722759
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c2.tif",
+      "label": "block_r3c2_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.0,
+      "class_pixels": {
+        "water": 269,
+        "vegetation": 18611,
+        "bare_earth": 20928,
+        "built_up": 222336,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c3",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.9762146146026,
+        36.090407183026,
+        -114.91815983391226,
+        36.13751278833076
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c3.tif",
+      "label": "block_r3c3_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.8038482666015625,
+      "class_pixels": {
+        "water": 930,
+        "vegetation": 2919,
+        "bare_earth": 47008,
+        "built_up": 563,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c4",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.86254320866412,
+        36.08837889727966,
+        -114.80442763634782,
+        36.13553504214829
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c4.tif",
+      "label": "block_r3c4_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.2220306396484375,
+      "class_pixels": {
+        "water": 20098,
+        "vegetation": 20844,
+        "bare_earth": 162248,
+        "built_up": 750,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c5",
+      "datetime": "2021-08-18T18:34:15.318000+00:00",
+      "bbox_wgs84": [
+        -114.7488831632816,
+        36.08624291607873,
+        -114.69070712740601,
+        36.13344940213997
+      ],
+      "cloud_cover": 2.825243,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c5.tif",
+      "label": "block_r3c5_label.tif",
+      "sentinel2_id": "S2A_11SPA_20210818_2_L2A",
+      "masked_fraction": 0.023773193359375,
+      "class_pixels": {
+        "water": 208906,
+        "vegetation": 1584,
+        "bare_earth": 45417,
+        "built_up": 5,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c6",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.63523508040949,
+        36.08399927552045,
+        -114.57699891023579,
+        36.13125590358423
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c6.tif",
+      "label": "block_r3c6_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 9.1552734375e-05,
+      "class_pixels": {
+        "water": 5740,
+        "vegetation": 86870,
+        "bare_earth": 169509,
+        "built_up": 1,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c7",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.52159956160561,
+        36.08164801351366,
+        -114.46330358757795,
+        36.12895458357643
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c7.tif",
+      "label": "block_r3c7_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.0612640380859375,
+      "class_pixels": {
+        "water": 118589,
+        "vegetation": 8724,
+        "bare_earth": 118750,
+        "built_up": 21,
+        "haul_road": 0
+      }
+    },
+    {
+      "id": "block_r3c8",
+      "datetime": "2021-08-18T18:34:12.144000+00:00",
+      "bbox_wgs84": [
+        -114.40797720801149,
+        36.07918916977699,
+        -114.3496217617453,
+        36.12654548102716
+      ],
+      "cloud_cover": 23.272693,
+      "crs": "EPSG:32611",
+      "width": 512,
+      "height": 512,
+      "image": "block_r3c8.tif",
+      "label": "block_r3c8_label.tif",
+      "sentinel2_id": "S2A_11SQA_20210818_2_L2A",
+      "masked_fraction": 0.019744873046875,
+      "class_pixels": {
+        "water": 19206,
+        "vegetation": 22147,
+        "bare_earth": 215559,
+        "built_up": 56,
+        "haul_road": 0
+      }
+    }
+  ]
+}
