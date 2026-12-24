@@ -17,3 +17,8 @@ outputs/predictions/*.tif
 
 # OS noise
 .DS_Store
+
+# Real data: rebuilt by scripts/make_real_archive.py
+data/real*/*.tif
+data/cache_real/
+outputs/real/seed_[0-9]*/
